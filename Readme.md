@@ -174,9 +174,9 @@ Các bước:
 
 - Ráp One-Pager — mở day28_one_pager_template.docx, chép các con số đã chốt từ Excel sang. 3 khối:
 
-|Khối|  Nội dung |
-| Pricing | Ngân sách khách · Value Metric + lý do · Cost/Job · Giá đề xuất · GM · Breakeven containment · cách neo giá|
-| GTM | Kênh + số chứng minh (ngân sách CAC vs CAC thực tế) · Pain Moment 3 phần · 90-day plan|
-| Evidence | 3 tài sản — đã có gì, thiếu gì, deadline|
+| Khối |  Nội dung |
+| Pricing | Ngân sách khách · Value Metric + lý do · Cost/Job · Giá đề xuất · GM · Breakeven containment · cách neo giá |
+| GTM | Kênh + số chứng minh (ngân sách CAC vs CAC thực tế) · Pain Moment 3 phần · 90-day plan |
+| Evidence | 3 tài sản — đã có gì, thiếu gì, deadline |
 
 Kết quả mong đợi: One-Pager đầy đủ 3 khối, cập nhật vào `NguyenTrungHieu_Day25_onepaper.docx`, mọi con số đều truy được về một ô trong Excel.  
