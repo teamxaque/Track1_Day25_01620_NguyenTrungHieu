@@ -13,68 +13,6 @@
 
 **Core job**: Giúp người dùng biến mục tiêu thành thói quen bền vững thông qua một chu trình Habit Formation đơn giản nhưng đầy đủ.
 
-> **Lưu ý**: Có thể tham khảo lại `D:\AI\VinUni\Day24-Track1-01620-NguyenTrungHieu\Readme.md` để hiểu rõ hơn về dự án và `D:\AI\VinUni\Day24-Track1-01620-NguyenTrungHieu\NguyenTrungHieu_day24.xlsx` để xem tôi đã dự toán giá và chi phí của sản phẩm này như thế nào.
-
-## Thông tin thêm
-
-### Tệp tin mục tiêu
-
-- Chỉnh sửa trong tệp `NguyenTrungHieu_Day25_model.xlsx` để thay đổi và cập nhật số liệu
-- Chỉnh sửa trong tệp `NguyenTrungHieu_Day25_onepaper.docx` để cập nhật phần nội dung
-
-### Quy ước số liệu — đọc trước khi chạm vào con số nào
-
-Mọi con số về giá API, giá sản phẩm và benchmark trong tài liệu này đều có nguồn ở §3.5 và được chốt ngày 26/08/2026. Giá AI thay đổi rất nhanh — nhiều mức giá ở đây là giá khuyến mại có hạn (đánh dấu ⏳).
-
-Khi làm bài, bạn phải tự mở lại trang giá của nhà cung cấp và cập nhật, kèm ghi ngày kiểm tra. Đây là một phần của bài tập, không phải chi tiết vặt. Một mô hình không ghi ngày là một mô hình không tin được.
-
-Quy ước tiền tệ. Giá API niêm yết bằng USD. Ví dụ quy đổi dùng tỷ giá giả định 26.000 ₫/USD — thay bằng tỷ giá thực tế khi bạn làm bài.
-
-### Nguồn tham chiếu giá
-
-Số liệu chốt ngày 26/08/2026. Mục có ⏳ là giá khuyến mại có hạn — kiểm tra lại trước khi dùng.
-
-**Giá API (dùng cho Cost/Job)**  
-
-1. Anthropic — Claude API pricing · <https://platform.claude.com/docs/en/about-claude/pricing> — Opus 5 $5/$25, Sonnet 5 $2/$10, Haiku 4.5 $1/$5 per 1M token. Cache read = 0,1× input; batch −50%.
-2. OpenAI — API pricing (docs) · <https://developers.openai.com/api/docs/pricing> — ⏳ GPT-5.6 Sol $4/$20 là giá khuyến mại 21/08–21/11/2026 (list $5/$30). Cached input = 10% input; Batch API −50%. ⚠️ Dòng Sol đang trong giai đoạn điều chỉnh giá liên tục — bắt buộc tự mở trang docs và ghi lại mức bạn thấy cùng ngày kiểm tra trước khi đưa vào model.
-3. Google — Gemini API pricing · <https://ai.google.dev/gemini-api/docs/pricing> — ⏳ Gemini 3.7 Flash $0,75/$3,75 khuyến mại đến 31/12/2026, sau đó về $1,50/$7,50. Gemini tính audio input theo giá riêng, cao hơn text.
-4. Deepgram — pricing · <https://deepgram.com/pricing> — Nova-3 pre-recorded $0,0043/phút; ⏳ streaming list $0,0077/phút, đang khuyến mại $0,0048/phút.
-5. AssemblyAI — pricing · <https://www.assemblyai.com/pricing> — Universal-2 async $0,0025/phút.
-6. Google Cloud Speech-to-Text · <https://cloud.google.com/speech-to-text/pricing> — có bậc giá theo sản lượng; tính tiền theo từng kênh audio.
-7. ElevenLabs — API pricing · <https://elevenlabs.io/pricing/api> — v3/v2 Multilingual $100 / 1M ký tự; Flash/Turbo $50 / 1M ký tự.
-8. Google Cloud Text-to-Speech · <https://cloud.google.com/text-to-speech/pricing> — Standard $4 / 1M ký tự, Studio $160 / 1M ký tự. Ký tự nhiều byte (CJK) vẫn tính là 1 ký tự.
-
-**Giá sản phẩm AI (dùng để benchmark Value Metric)**  
-
-1. Intercom Fin — pricing · <https://fin.ai/pricing/> — $0,99/resolution · $9,99/qualification. Định nghĩa outcome: <https://fin.ai/help/en/articles/13975800-fin-pricing-outcomes>
-2. Intercom — Building outcome-based pricing for Fin for Sales (08/05/2026) · <https://www.intercom.com/blog/building-outcome-based-pricing-for-fin-for-sales/>
-3. GitHub Copilot — plans & AI Credits · <https://docs.github.com/en/copilot/get-started/plans> · <https://docs.github.com/en/copilot/concepts/billing/usage-based-billing-for-individuals>
-4. GitHub — Copilot is moving to usage-based billing (hiệu lực 01/06/2026) · <https://github.blog/news-insights/company-news/github-copilot-is-moving-to-usage-based-billing/> — case study đổi Value Metric quan trọng nhất năm 2026.
-5. Salesforce Agentforce — pricing · <https://www.salesforce.com/agentforce/pricing/> — Flex Credits $500/100.000 ($0,10/action), $2/conversation, $5/user/tháng.
-6. Zendesk — outcome-based pricing · <https://www.zendesk.com/blog/ai/agentic-ai/outcome-based-pricing/> · <https://support.zendesk.com/hc/en-us/articles/9570369117338-About-automated-resolution-tiers> — 3 bậc resolution; $1,50/automated resolution (công bố trên blog, không trên trang giá).
-7. Notion — pricing & credits · <https://www.notion.com/pricing> · <https://www.notion.com/help/what-are-notion-credits> — bỏ add-on AI theo seat (05/2025), thêm credits (2026).
-8. Cursor — pricing · <https://cursor.com/pricing> · <https://cursor.com/blog/june-2025-pricing>
-9. Clay — pricing · <https://www.clay.com/pricing> — hybrid: phí nền không giới hạn seat + Actions/Data Credits.
-10. Sierra — Outcome-based pricing for AI agents · <https://sierra.ai/blog/outcome-based-pricing-for-ai-agents> — Sierra mô tả mô hình nhưng không công bố giá; mọi con số $/resolution lưu hành trên mạng đều là nguồn thứ cấp chưa xác nhận.
-
-**Benchmark biên lợi nhuận & GTM**  
-
- 1. ICONIQ — 2026 State of AI Report: The Builder's Economy (07/2026) · <https://www.iconiq.com/growth/reports/state-of-ai-2026> — GM AI-native ~45% (2025) → ~53% (2026E) → ~59% (2027E); 84% đẩy một phần chi phí token sang khách; 92% nói chi phí AI khó dự đoán.
- 2. Bessemer — State of the Cloud 2024 · <https://www.bvp.com/atlas/state-of-the-cloud-2024> — vertical AI ~65% GM, model cost ≈10% doanh thu (~25% COGS).
- 3. Bessemer — Scaling to $100 Million (cập nhật 2024) · <https://www.bvp.com/assets/uploads/2021/09/Scaling-to-100-Million-by-Mary-DOnofrio_updated2024.pdf> — GM cloud trung bình 65–70% (middle 50%: 60–80%); CAC payback SMB <12 · Mid <18 · Enterprise <24 tháng.
- 4. David Skok — SaaS Metrics 2.0 (cập nhật 06/2026) · <https://www.forentrepreneurs.com/saas-metrics-2/> — LTV/CAC ≥3 · payback <12 tháng (SMB) / <24 (mid-market) / <36 (enterprise); NRR >125%; churn <10% (SMB) / <15% (Mid) / <25% (Enterprise).
- 5. a16z — The New Business of AI (2020) · <https://a16z.com/the-new-business-of-ai-and-how-its-different-from-traditional-software/> — đã 6 năm, dùng làm khung tư duy, không dùng làm số liệu hiện tại.
- 6. ICONIQ — The State of GTM in 2026 · <https://www.iconiq.com> — cost per lead $500 / $600 / $800 và cost per opportunity $6.300 / $8.000 / $11.200 theo phân khúc (tr.22).
- 7. Tomasz Tunguz — The Smallest ACV to Justify an Inside Sales Team (2016) · <https://tomtunguz.com/smallest-acv-to-justify-inside-sales-team/> — ngưỡng ~$3.000 ACV, có kèm giả định để tính lại.
- 8. Tomasz Tunguz — Is There a No Man's Land in SaaS ACVs? (2017) · <https://tomtunguz.com/no-mans-land-saas/> — bác bỏ giả thuyết "vùng chết ACV" bằng dữ liệu công ty đại chúng.
- 9. Christoph Janz — Five Ways to Build a $100M Business (2014) · <http://christophjanz.blogspot.com/2014/10/five-ways-to-build-100-million-business.html> — khung phân tầng ACV và kênh tương ứng.
-
-**Về con số "Copilot lỗ $80/user"**  
-
- 1. The Register (11/10/2023) · <https://www.theregister.com/2023/10/11/github_ai_copilot_microsoft/> — tường thuật bản tin WSJ: lỗ trung bình >$20/user/tháng, user nặng tới $80/tháng.
- 2. ARK Invest, Issue #388 · <https://www.ark-invest.com/newsletters/issue-388> — dẫn phát biểu phủ nhận của GitHub VP Product Mario Rodriguez.
-
 ## Các bước thực hiện
 
 ### Trạm 1: Ngân sách khách & định nghĩa Job
