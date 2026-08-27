@@ -4,7 +4,7 @@
 
 | Họ và tên | MSSV |
 | :--- | ---: |
-| Nguyễn Trọng Hiếu | 016200000000 |
+| Nguyễn Trọng Hiếu | 01620 |
 
 ## Tên dự án
 
