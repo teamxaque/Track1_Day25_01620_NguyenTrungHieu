@@ -8,7 +8,7 @@
 
 ## Tên dự án
 
-**Dự án**: **Habit Tracking và Cảm hứng**
+**Dự án**: **Habit Tracking và Cảm hứng**  
 **Personal**: Nhóm sinh viên đại học quan tâm đến self-improvement, muốn xây dựng các thói quen tốt như học tập, tập thể dục, đọc sách, thiền hoặc phát triển kỹ năng mềm.
 
 **Core job**: Giúp người dùng biến mục tiêu thành thói quen bền vững thông qua một chu trình Habit Formation đơn giản nhưng đầy đủ.
